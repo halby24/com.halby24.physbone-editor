@@ -1,0 +1,14 @@
+{
+  "name": "com.halby24.physbone-editor",
+  "displayName": "PhysBone Editor",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Editor extension for editing multiple PhysBones simultaneously",
+  "author": {
+    "name": "halby24"
+  },
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.7.0",
+    "nadena.dev.ndmf": ">=1.5.0"
+  }
+}
