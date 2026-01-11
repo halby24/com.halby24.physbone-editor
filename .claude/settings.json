@@ -1,7 +1,12 @@
 {
     "permissions": {
         "allow": [
-            "Read(../../**)"
+            "Read(../../**)",
+            "Bash(find:*)",
+            "Bash(grep:*)",
+            "WebFetch",
+            "WebSearch",
+            "mcp__UnityMCP"
         ]
     }
 }
